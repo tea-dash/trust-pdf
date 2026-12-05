@@ -1,0 +1,444 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07915B522DBFD0F82EA2F7FF /* ScanPDF.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1416FD925AC3F986232CBBC3 /* ScanPDF.swift */; };
+		33FA77BD0973855DA7970541 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A69F82AF42E19AA9FC753EC /* Camera.swift */; };
+		735B1307A4F045BC59F4AD38 /* TrustPDFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9194FAE1B137FAA53DF1162 /* TrustPDFApp.swift */; };
+		7BFD6519CFF2224A37F9E559 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFA42A2A4BEC4E1CAF482B94 /* Library.swift */; };
+		859FE07BF878B8A12265FB47 /* DocumentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626FFFF091789251EC4E8F56 /* DocumentView.swift */; };
+		8F9E993F158CFFA7E82A638A /* TrustPDFTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F0DB2327DD3E64964CF3BE0 /* TrustPDFTests.swift */; };
+		950C100BB959892A8D7C8E2C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E49F17D4C42847E56FD3A6D9 /* Assets.xcassets */; };
+		9D180507D2F291FF57533939 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5ED1A4E3D96001E67CF78F4 /* LibraryView.swift */; };
+		A19E15EAD2CAC89860AF1AC5 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA4D80DE85E09CEE0A7C2A5 /* Design.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9D11BCC23EE1574E1C5B1751 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8F15CC61682800ACD0583C94 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 50F351F9DCF18F3B6B3AB912;
+			remoteInfo = "Trust PDF";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1416FD925AC3F986232CBBC3 /* ScanPDF.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanPDF.swift; sourceTree = "<group>"; };
+		1A449E397BCEA48D37A2653C /* Trust PDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Trust PDF.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F0DB2327DD3E64964CF3BE0 /* TrustPDFTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrustPDFTests.swift; sourceTree = "<group>"; };
+		626FFFF091789251EC4E8F56 /* DocumentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentView.swift; sourceTree = "<group>"; };
+		7A69F82AF42E19AA9FC753EC /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		9EA4D80DE85E09CEE0A7C2A5 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		A9194FAE1B137FAA53DF1162 /* TrustPDFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrustPDFApp.swift; sourceTree = "<group>"; };
+		C5ED1A4E3D96001E67CF78F4 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		E49F17D4C42847E56FD3A6D9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EFA42A2A4BEC4E1CAF482B94 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		FDCB6F3F46C6BA6E5797AB17 /* TrustPDFTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TrustPDFTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		53866A553D48AA66CAB7CC4B /* TrustPDFTests */ = {
+			isa = PBXGroup;
+			children = (
+				4F0DB2327DD3E64964CF3BE0 /* TrustPDFTests.swift */,
+			);
+			path = TrustPDFTests;
+			sourceTree = "<group>";
+		};
+		580B9DEDC56A5D4678B88945 = {
+			isa = PBXGroup;
+			children = (
+				5E7B20FC8F9CD06593C0CCE1 /* TrustPDF */,
+				53866A553D48AA66CAB7CC4B /* TrustPDFTests */,
+				AB61558E313BAE975319B2D2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5E7B20FC8F9CD06593C0CCE1 /* TrustPDF */ = {
+			isa = PBXGroup;
+			children = (
+				E49F17D4C42847E56FD3A6D9 /* Assets.xcassets */,
+				7A69F82AF42E19AA9FC753EC /* Camera.swift */,
+				9EA4D80DE85E09CEE0A7C2A5 /* Design.swift */,
+				626FFFF091789251EC4E8F56 /* DocumentView.swift */,
+				EFA42A2A4BEC4E1CAF482B94 /* Library.swift */,
+				C5ED1A4E3D96001E67CF78F4 /* LibraryView.swift */,
+				1416FD925AC3F986232CBBC3 /* ScanPDF.swift */,
+				A9194FAE1B137FAA53DF1162 /* TrustPDFApp.swift */,
+			);
+			path = TrustPDF;
+			sourceTree = "<group>";
+		};
+		AB61558E313BAE975319B2D2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A449E397BCEA48D37A2653C /* Trust PDF.app */,
+				FDCB6F3F46C6BA6E5797AB17 /* TrustPDFTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		50F351F9DCF18F3B6B3AB912 /* Trust PDF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5C2ED1DACBF801FF5013E81 /* Build configuration list for PBXNativeTarget "Trust PDF" */;
+			buildPhases = (
+				D2809988D14E471D8913F5DB /* Sources */,
+				9B9EDD0E485164A0ECF9BEBC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Trust PDF";
+			packageProductDependencies = (
+			);
+			productName = "Trust PDF";
+			productReference = 1A449E397BCEA48D37A2653C /* Trust PDF.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E6000167D3BED5792D7F02E6 /* TrustPDFTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53A7FFEC8FC94829F1ACC353 /* Build configuration list for PBXNativeTarget "TrustPDFTests" */;
+			buildPhases = (
+				8C0836035E1D4F80C2E3A2F2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3AA49A88A2886F006F7B5107 /* PBXTargetDependency */,
+			);
+			name = TrustPDFTests;
+			packageProductDependencies = (
+			);
+			productName = TrustPDFTests;
+			productReference = FDCB6F3F46C6BA6E5797AB17 /* TrustPDFTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8F15CC61682800ACD0583C94 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 01B0F4287D9D6FA5E155F74C /* Build configuration list for PBXProject "Trust PDF" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 580B9DEDC56A5D4678B88945;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AB61558E313BAE975319B2D2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				50F351F9DCF18F3B6B3AB912 /* Trust PDF */,
+				E6000167D3BED5792D7F02E6 /* TrustPDFTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B9EDD0E485164A0ECF9BEBC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				950C100BB959892A8D7C8E2C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C0836035E1D4F80C2E3A2F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F9E993F158CFFA7E82A638A /* TrustPDFTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2809988D14E471D8913F5DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33FA77BD0973855DA7970541 /* Camera.swift in Sources */,
+				A19E15EAD2CAC89860AF1AC5 /* Design.swift in Sources */,
+				859FE07BF878B8A12265FB47 /* DocumentView.swift in Sources */,
+				7BFD6519CFF2224A37F9E559 /* Library.swift in Sources */,
+				9D180507D2F291FF57533939 /* LibraryView.swift in Sources */,
+				07915B522DBFD0F82EA2F7FF /* ScanPDF.swift in Sources */,
+				735B1307A4F045BC59F4AD38 /* TrustPDFApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3AA49A88A2886F006F7B5107 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 50F351F9DCF18F3B6B3AB912 /* Trust PDF */;
+			targetProxy = 9D11BCC23EE1574E1C5B1751 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1466235B979B5626AF1DB8E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = Y95M6LU3SW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Trust PDF";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Capture document pages to create searchable PDFs on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paperkeep.scanner;
+				PRODUCT_MODULE_NAME = TrustPDF;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C6FB7B0BDB375AC8A06D5E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B4B69198E46FFC8AA84FAD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A0F6B574EEDBA2CF51D853A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paperkeep.TrustPDFTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Trust PDF.app/Trust PDF";
+			};
+			name = Release;
+		};
+		BFE803E4C9AF616C1B08C0DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paperkeep.TrustPDFTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Trust PDF.app/Trust PDF";
+			};
+			name = Debug;
+		};
+		DD63E0F42B750457E2FC6605 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = Y95M6LU3SW;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Trust PDF";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Capture document pages to create searchable PDFs on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.paperkeep.scanner;
+				PRODUCT_MODULE_NAME = TrustPDF;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01B0F4287D9D6FA5E155F74C /* Build configuration list for PBXProject "Trust PDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C6FB7B0BDB375AC8A06D5E3 /* Debug */,
+				3B4B69198E46FFC8AA84FAD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		53A7FFEC8FC94829F1ACC353 /* Build configuration list for PBXNativeTarget "TrustPDFTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFE803E4C9AF616C1B08C0DA /* Debug */,
+				A0F6B574EEDBA2CF51D853A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D5C2ED1DACBF801FF5013E81 /* Build configuration list for PBXNativeTarget "Trust PDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1466235B979B5626AF1DB8E3 /* Debug */,
+				DD63E0F42B750457E2FC6605 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8F15CC61682800ACD0583C94 /* Project object */;
+}
